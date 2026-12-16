@@ -21,7 +21,7 @@ export default function App() {
         <div className="pt-10 md:pt-40 z-[1] relative">
           <About />
         </div>
-        <motion.div className="top-0 left-0 z-[2] absolute w-full h-full">
+        <motion.div className="top-0 left-0 z-[2] absolute w-full h-full pointer-events-none">
           <motion.div
             drag
             dragConstraints={ref}
@@ -29,7 +29,7 @@ export default function App() {
             dragMomentum={true}
             dragTransition={{ bounceStiffness: 600, bounceDamping: 50 }}
 
-            className="rounded-full md:scale-100 scale-100  w-fit h-fit">
+            className="rounded-full md:scale-100 scale-100  w-fit h-fit pointer-events-auto">
             <Drone />
           </motion.div>
         </motion.div>
